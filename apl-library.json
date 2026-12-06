@@ -1,0 +1,20 @@
+{
+  "name": "mailsuite",
+  "package": "mailsuite",
+  "version": "1.0.0",
+  "title": "مكتبة mailsuite — مكتبة mailsuite للغة APL للغة APL",
+  "description": "مكتبة mailsuite للغة APL. كلمات عربية للغة APL تلف حزمة mailsuite.",
+  "entry": "mailsuite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mailsuite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mailsuite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mailsuite"
+}
