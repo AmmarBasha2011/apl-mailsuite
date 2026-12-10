@@ -3,7 +3,7 @@
  "package": "mailsuite",
  "version": "1.0.0",
  "title": "مكتبة mailsuite للغة APL",
- "description": "مكتبة mailsuite للغة APL. كلمات عربية للغة APL تلف حزمة mailsuite.",
+ "description": "قراءة البريد وتحليله وإرساله بأسماء عربية: توقيع ARC والتحقق من سلسلته.",
  "entry": "mailsuite_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
